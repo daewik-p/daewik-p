@@ -2,16 +2,16 @@
 **First-year CSE (AI & ML) student at Chinmaya Vishwa Vidyapeeth | Passionate about AI, ML, Web Development and building impactful solutions | Aspiring Machine Learning Engineer**
 
 ## 🔭 I'm currently working on
-1. **College Bus Tracker App** (Flutter + Arduino) _(TEAM)_ \
-📍 Developing a real-time College Bus Tracker App using Flutter, integrated with an **Arduino-based GPS module**. The mobile app prototype is complete and currently displays the _bus route and live location_. Presently working on backend integration and deployment pipeline with **AWS**.
+1. **College Bus Tracker App** (Flutter + ESP32) _(TEAM)_ \
+📍 Developing a real-time College Bus Tracker App using Flutter, integrated with an **ESP32 based GPS module**. The mobile app prototype is complete and currently displays the _bus route and live location_. Presently working on backend integration and deployment pipeline with **AWS**.
 
 2. **Student Marks Portal** (Flask + MySQL) _(INDIVIDUAL)_ \
 📝 Building a Flask + MySQL web app for students and parents to securely view test marks. Implemented authentication with **password hashing and session management**. Currently developing an **admin dashboard** to allow teachers to upload marks via _CSV_. (Frontend styled with AI-assisted CSS).
 
-3. **Underwater ROV Internship** (SAUVC 2026) _(TEAM)_ \
-🌊 Contributing to an underwater ROV project for SAUVC 2026. Working on **object detection with OpenCV**, setting up the Raspberry Pi 5 **development environment**, and _collaborating_ with my team to build and test **ROS2** nodes for integration with the ROV.
+3. **Underwater AUV Internship** (SAUVC 2026) _(TEAM)_ \
+🌊 Contributing to an underwater AUV project for SAUVC 2026. Working on **object detection with OpenCV**, setting up the Raspberry Pi 5 **development environment**, and _collaborating_ with my team to build and test **ROS2** nodes for integration with the ROV.
 
-## 🌱 I'm currently learning
+## 🌱 My Ongoing Explorations
 
 | Topic | Focus |
 |-------|-------|
